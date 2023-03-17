@@ -6,5 +6,5 @@ This project is developed with the intent of making hotel management easy and ad
 * first clone the project or download it
 * `cd` into client directory
 * run `npm i`
-*run `npm run dev`
-this will start the client side proxy server at localhost://3000
+* run `npm run dev`
+this will start the client side proxy server at `localhost://3000`
