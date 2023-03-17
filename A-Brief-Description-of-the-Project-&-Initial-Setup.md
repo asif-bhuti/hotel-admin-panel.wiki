@@ -4,7 +4,7 @@ This project is developed with the intent of making hotel management easy and ad
 
 ### To setup this project and run it in you local machine
 * first clone the project or download it
-* cd into client directory
+* `cd` into client directory
 * run `npm i`
-*npm run dev
+*run `npm run dev`
 this will start the client side proxy server at localhost://3000
